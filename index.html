@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anesthesia Conference Guide — UCSF Residents</title>
+  <title>Anesthesia Conference Guide — UCSF Residents &amp; Fellows</title>
   <style>
     :root {
       --navy:        #1a3a5c;
@@ -47,6 +47,10 @@
       padding: .25rem .7rem; font-size: .8rem; font-weight: 600; color: #92400e;
       display: flex; align-items: center; gap: .35rem;
     }
+    a.alert-chip { text-decoration: none; cursor: pointer; transition: background .15s, box-shadow .15s; }
+    a.alert-chip:hover, a.alert-chip:focus-visible { background: #fffbeb; box-shadow: 0 1px 4px rgba(146,64,14,.25); }
+    .alert-go { margin-left: .2rem; font-size: .72rem; font-weight: 700; color: var(--teal); white-space: nowrap; }
+    a.alert-chip:hover .alert-go { text-decoration: underline; }
     .alert-chip .dot { width: 7px; height: 7px; background: var(--open-green); border-radius: 50%; flex-shrink: 0; animation: pulse 1.5s infinite; }
     @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
 
@@ -316,9 +320,9 @@
 
 <header>
   <h1>Anesthesia Conference Guide</h1>
-  <div class="subtitle">Presentation &amp; abstract opportunities for UCSF Anesthesia Residents</div>
+  <div class="subtitle">Presentation &amp; abstract opportunities for UCSF Anesthesia Residents and Fellows</div>
   <div class="meta">
-    <span>Academic Years 2026–27 &amp; 2027–28</span>
+    <span>Academic Years 2026–27 through 2028–29</span>
     <span>Last updated: December 2, 2026</span>
     <span>Gregory A. Chinn, MD PhD — UCSF Anesthesia &amp; Perioperative Care</span>
   </div>
@@ -349,6 +353,7 @@
   <span class="controls-label">View:</span>
   <button class="view-btn active" id="btn-grid">&#9783; Cards</button>
   <button class="view-btn" id="btn-list">&#9776; List by Date</button>
+  <button class="view-btn" id="btn-deadlines">&#9200; By Deadline</button>
 </div>
 
 <div class="app-body">
@@ -389,11 +394,21 @@
       <div class="year-section" id="section-2728">
         <div class="year-header">
           <span class="year-label">AY 2027–28</span>
-          <h2>July 2027 &amp; Beyond</h2>
+          <h2>July 2027 – June 2028</h2>
           <div class="year-divider"></div>
           <span class="year-count"></span>
         </div>
         <div class="cards-grid" id="grid-2728"></div>
+      </div>
+
+      <div class="year-section" id="section-2829">
+        <div class="year-header">
+          <span class="year-label">AY 2028–29</span>
+          <h2>July 2028 &amp; Beyond — Dates Announced Early</h2>
+          <div class="year-divider"></div>
+          <span class="year-count"></span>
+        </div>
+        <div class="cards-grid" id="grid-2829"></div>
       </div>
 
       <div class="year-section" id="section-past">
@@ -445,7 +460,7 @@
 // abstractConfirmedOpenOn records when a call was verified open, not its original opening.
 // abstractClosesAt uses an explicit ISO timestamp when a cutoff time is published.
 // Date-only boundaries use abstractTimeZone, default America/Los_Angeles (UCSF).
-// ay: '2026-27' | '2027-28' | 'past'
+// ay: '2026-27' | '2027-28' | '2028-29' | 'past'
 // lastVerified: [y,m,d] when the entry was last checked against the official page;
 //   the monthly check lists the least recently verified entries for review.
 // ══════════════════════════════════════════════════════════════
@@ -1071,6 +1086,181 @@ const CONFERENCES = [
     focus: "Neuroanesthesiology, neurocritical care, and perioperative neuroscience. Official future-meeting dates and venue are confirmed; 2027 abstract submission details are not yet announced.",
   },
 
+  // ─── AY 2027-28 (added Dec 2026) ─────────────────────────────
+  {
+    id: 'csa-winter-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'CSA Winter',
+    name: 'CSA Winter Conference 2028',
+    society: 'California Society of Anesthesiologists',
+    start: [2028,1,31],
+    end: [2028,2,4],
+    location: 'Grand Wailea, Maui, HI',
+    abstractDeadline: null,
+    abstractDeadlineText: 'No abstract call verified — CME conference',
+    abstractStatus: 'tbd',
+    abstractUrl: null,
+    tags: ['core','california'],
+    color: '#d97706',
+    ay: '2027-28',
+    url: 'https://csahq.org/events/',
+    focus: 'CSA winter CME meeting in Maui. Dates and venue from the CSA events listing.',
+  },
+  {
+    id: 'ccas-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'CCAS',
+    name: 'CCAS Annual Meeting 2028',
+    society: 'Congenital Cardiac Anesthesia Society',
+    start: [2028,3,15],
+    end: [2028,3,15],
+    location: 'Gaylord National Resort & Convention Center, Oxon Hill, MD',
+    abstractDeadline: null,
+    abstractDeadlineText: 'TBD — typically late October 2027',
+    abstractStatus: 'tbd',
+    abstractUrl: 'https://ccasociety.org/meetings/upcoming/',
+    tags: ['cardiac','pediatric'],
+    color: '#dc2626',
+    ay: '2027-28',
+    url: 'https://ccasociety.org/meetings/upcoming/',
+    focus: 'Congenital cardiac anesthesia meeting held the day before SPA-AAP 2028 at the same venue.',
+  },
+  {
+    id: 'sea-spring-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'SEA Spring',
+    name: 'SEA Spring Meeting 2028',
+    society: 'Society for Education in Anesthesia',
+    start: [2028,3,31],
+    end: [2028,4,2],
+    location: 'The Woodlands Resort, The Woodlands, TX',
+    abstractDeadline: null,
+    abstractDeadlineText: 'TBD — typically early fall 2027',
+    abstractStatus: 'tbd',
+    abstractUrl: 'https://www.seahq.org/call-for-abstracts',
+    tags: ['education','academic'],
+    color: '#6d28d9',
+    ay: '2027-28',
+    url: 'https://www.seahq.org/upcoming-meetings',
+    focus: 'Education-focused meeting: curriculum, simulation, assessment, and GME research.',
+  },
+  {
+    id: 'sccm-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'SCCM',
+    name: 'SCCM Critical Care Congress 2028',
+    society: 'Society of Critical Care Medicine',
+    start: [2028,4,9],
+    end: [2028,4,11],
+    location: 'Baltimore, MD — venue TBD',
+    abstractDeadline: null,
+    abstractDeadlineText: 'TBD — typically early September 2027',
+    abstractStatus: 'tbd',
+    abstractUrl: 'https://www.sccm.org/annual-congress/abstracts-and-case-reports',
+    tags: ['critical','academic'],
+    color: '#b91c1c',
+    ay: '2027-28',
+    url: 'https://www.sccm.org/annual-congress/future-congress-dates',
+    focus: 'Multidisciplinary critical care congress; research abstracts and case reports.',
+  },
+  {
+    id: 'iars-socca-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'IARS / SOCCA',
+    name: 'IARS / SOCCA Annual Meeting 2028',
+    society: 'International Anesthesia Research Society & Society of Critical Care Anesthesiologists',
+    start: [2028,4,21],
+    end: [2028,4,23],
+    location: 'Anaheim Marriott, Anaheim, CA',
+    abstractDeadline: null,
+    abstractDeadlineText: 'TBD — typically early December 2027',
+    abstractStatus: 'tbd',
+    abstractUrl: 'https://meetings.iars.org/abstracts/submissions/',
+    tags: ['core','critical','academic'],
+    color: '#0f766e',
+    ay: '2027-28',
+    url: 'https://meetings.iars.org/past-future-meetings/future/',
+    focus: 'Research-focused anesthesia meeting close to home in Anaheim. IARS lists 2029 as May 4–6 in Washington, DC.',
+  },
+  {
+    id: 'soap-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'SOAP',
+    name: 'SOAP 60th Annual Meeting 2028',
+    society: 'Society for Obstetric Anesthesia and Perinatology',
+    start: [2028,4,27],
+    end: [2028,4,30],
+    location: 'El Conquistador Resort, Fajardo, Puerto Rico',
+    abstractDeadline: null,
+    abstractDeadlineText: '2028 abstract call and deadline not yet announced',
+    abstractStatus: 'tbd',
+    abstractUrl: 'https://www.soap.org/future-meetings',
+    tags: ['obstetric','academic'],
+    color: '#9333ea',
+    ay: '2027-28',
+    url: 'https://www.soap.org/future-meetings',
+    focus: 'Obstetric anesthesia research and case reports.',
+  },
+  {
+    id: 'asra-regional-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'ASRA Regional',
+    name: 'ASRA Regional & Acute Pain 2028',
+    society: 'American Society of Regional Anesthesia & Pain Medicine — 53rd Annual',
+    start: [2028,5,18],
+    end: [2028,5,20],
+    location: 'JW Marriott Tampa Water Street & Marriott Tampa Water Street, Tampa, FL',
+    abstractDeadline: null,
+    abstractDeadlineText: 'TBD — typically early February 2028',
+    abstractStatus: 'tbd',
+    abstractUrl: 'https://asra.com/events-education/ra-acute-meeting',
+    tags: ['regional'],
+    color: '#be185d',
+    ay: '2027-28',
+    url: 'https://asra.com/events-education/event-item/2028/05/18/events/53rd-annual-regional-anesthesiology-and-pain-medicine-meeting',
+    focus: 'Nerve blocks, ultrasound guidance, acute pain, ERAS.',
+  },
+
+  // ─── AY 2028-29 ────────────────────────────────────────────
+  {
+    id: 'asa-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'ASA',
+    name: 'ANESTHESIOLOGY 2028',
+    society: 'American Society of Anesthesiologists',
+    start: [2028,10,20],
+    end: [2028,10,24],
+    location: 'Chicago, IL — venue TBD',
+    abstractDeadline: null,
+    abstractDeadlineText: 'TBD — scientific abstracts typically January–March 2028',
+    abstractStatus: 'tbd',
+    abstractUrl: 'https://www.asahq.org/annualmeeting/education/submissions',
+    tags: ['core','academic','critical'],
+    color: '#1a3a5c',
+    ay: '2028-29',
+    url: 'https://www.asahq.org/annualmeeting/attend/futuredates',
+    focus: 'ASA annual meeting. ASA lists 2029 as October 19–23 in San Diego, CA.',
+  },
+  {
+    id: 'csa-fall-2028',
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
+    abbr: 'CSA Fall',
+    name: 'CSA Fall Conference 2028',
+    society: 'California Society of Anesthesiologists',
+    start: [2028,11,13],
+    end: [2028,11,17],
+    location: 'Fairmont Orchid, Big Island, HI',
+    abstractDeadline: null,
+    abstractDeadlineText: 'No abstract call verified — CME conference',
+    abstractStatus: 'tbd',
+    abstractUrl: null,
+    tags: ['core','california'],
+    color: '#d97706',
+    ay: '2028-29',
+    url: 'https://csahq.org/events/',
+    focus: 'CSA fall CME meeting on the Big Island.',
+  },
+
   // ─── PAST (AY 2025-26) ─────────────────────────────────────
   {
     id: 'warc-2026',
@@ -1369,12 +1559,13 @@ function renderCard(c) {
 // RENDER GRIDS
 // ══════════════════════════════════════════════════════════════
 function renderGrids() {
-  const groups = { '2026-27': [], '2027-28': [], 'past': [] };
+  const groups = { '2026-27': [], '2027-28': [], '2028-29': [], 'past': [] };
   CONFERENCES.forEach(c => groups[c.ay].push(c));
   Object.values(groups).forEach(group => group.sort((a,b) => (mkDate(a.start)?.getTime() ?? Infinity) - (mkDate(b.start)?.getTime() ?? Infinity)));
 
   document.getElementById('grid-2627').innerHTML = groups['2026-27'].map(renderCard).join('');
   document.getElementById('grid-2728').innerHTML = groups['2027-28'].map(renderCard).join('');
+  document.getElementById('grid-2829').innerHTML = groups['2028-29'].map(renderCard).join('');
   document.getElementById('grid-past').innerHTML  = groups['past'].map(renderCard).join('');
   updateCounts();
 }
@@ -1382,18 +1573,48 @@ function renderGrids() {
 // ══════════════════════════════════════════════════════════════
 // RENDER LIST BY DATE
 // ══════════════════════════════════════════════════════════════
-function renderList() {
-  const ayOrder = {past: 0, '2026-27': 1, '2027-28': 2};
-  const sorted = [...CONFERENCES].sort((a,b) => ayOrder[a.ay] - ayOrder[b.ay] ||
-    (mkDate(a.start)?.getTime() ?? Infinity) - (mkDate(b.start)?.getTime() ?? Infinity));
-  let html = '';
-  let lastAY = null;
-  const ayLabels = { '2026-27':'Academic Year 2026–27 (July 2026 – June 2027)', '2027-28':'Academic Year 2027–28 (July 2027+)', 'past':'Past Meetings (AY 2025–26 and fall 2026)' };
+// The table serves two views: 'date' (by meeting date, grouped by academic year) and
+// 'deadline' (by abstract deadline, grouped by status; past meetings left out).
+let listMode = 'date';
+const startTime = c => mkDate(c.start)?.getTime() ?? Infinity;
+function closeTime(c) {
+  if (c.abstractClosesAt) return new Date(c.abstractClosesAt).getTime();
+  return mkDate(c.abstractDeadline)?.getTime() ?? Infinity;
+}
+function openTime(c) {
+  if (c.abstractOpensAt) return new Date(c.abstractOpensAt).getTime();
+  return mkDate(c.abstractOpensOn)?.getTime() ?? closeTime(c);
+}
 
-  sorted.forEach(c => {
-    if (c.ay !== lastAY) {
-      html += `<tr class="list-section-header" data-ay="${c.ay}"><td colspan="7">${ayLabels[c.ay]}</td></tr>`;
-      lastAY = c.ay;
+function listRowsByDate() {
+  const ayOrder = {past: 0, '2026-27': 1, '2027-28': 2, '2028-29': 3};
+  const labels = { '2026-27':'Academic Year 2026–27 (July 2026 – June 2027)', '2027-28':'Academic Year 2027–28 (July 2027 – June 2028)', '2028-29':'Academic Year 2028–29 (July 2028+)', 'past':'Past Meetings (AY 2025–26 and fall 2026)' };
+  return [...CONFERENCES]
+    .sort((a,b) => ayOrder[a.ay] - ayOrder[b.ay] || startTime(a) - startTime(b))
+    .map(c => [c.ay, labels[c.ay], c]);
+}
+
+function listRowsByDeadline() {
+  const groups = [
+    ['open',     'Open now — closing soonest first',              (a,b) => closeTime(a) - closeTime(b)],
+    ['upcoming', 'Opening soon — confirmed opening dates',        (a,b) => openTime(a) - openTime(b)],
+    ['tbd',      'Not yet announced — by meeting date',           (a,b) => startTime(a) - startTime(b)],
+    ['closed',   'Closed for this cycle — meeting still ahead',   (a,b) => startTime(a) - startTime(b)],
+  ];
+  const current = CONFERENCES.filter(c => c.ay !== 'past');
+  return groups.flatMap(([status, label, cmp]) =>
+    current.filter(c => getAbstractStatus(c) === status).sort(cmp).map(c => ['dl-' + status, label, c]));
+}
+
+function renderList() {
+  const rows = listMode === 'deadline' ? listRowsByDeadline() : listRowsByDate();
+  let html = '';
+  let lastGroup = null;
+
+  rows.forEach(([group, label, c]) => {
+    if (group !== lastGroup) {
+      html += `<tr class="list-section-header" data-group="${group}"><td colspan="7">${label}</td></tr>`;
+      lastGroup = group;
     }
     const isPast = c.ay === 'past';
     let absHtml;
@@ -1414,7 +1635,7 @@ function renderList() {
     <tr class="${isPast ? 'list-past' : ''}"
         data-tags="${c.tags.join(' ')}"
         data-abstract="${getAbstractStatus(c)}"
-        data-ay="${c.ay}">
+        data-group="${group}">
       <td>
         <div class="list-date">${fmtRange(c)}</div>
         <small>${c.abstractDeadlineText ? 'Abstract: '+c.abstractDeadlineText : ''}</small>
@@ -1575,7 +1796,7 @@ function renderAlerts() {
   }
   document.getElementById('alert-banner').style.display = '';
   const html = openConfs.map(c =>
-    `<div class="alert-chip"><span class="dot"></span><strong>${c.abbr}</strong> — Deadline <strong>${c.abstractDeadlineText}</strong> · ${c.location.split(',')[0]}, ${fmtRange(c)}</div>`
+    `<a class="alert-chip" href="${c.abstractUrl || c.url}" target="_blank" rel="noopener" title="Open the ${c.abbr} abstract submission page"><span class="dot"></span><strong>${c.abbr}</strong> — Deadline <strong>${c.abstractDeadlineText}</strong> · ${c.location.split(',')[0]}, ${fmtRange(c)} <span class="alert-go">Submit ↗</span></a>`
   ).join('');
   document.getElementById('alert-items').innerHTML = html;
 }
@@ -1609,8 +1830,8 @@ function applyFilter(filter) {
   });
   // Hide section headers that have no visible rows
   document.querySelectorAll('#list-tbody tr.list-section-header').forEach(header => {
-    const ay = header.dataset.ay;
-    const hasVisible = [...document.querySelectorAll(`#list-tbody tr[data-ay="${ay}"]`)]
+    const group = header.dataset.group;
+    const hasVisible = [...document.querySelectorAll(`#list-tbody tr[data-group="${group}"]`)]
       .some(r => !r.classList.contains('list-hidden') && !r.classList.contains('list-section-header'));
     header.classList.toggle('list-hidden', !hasVisible);
   });
@@ -1621,7 +1842,7 @@ function applyFilter(filter) {
 // COUNTS
 // ══════════════════════════════════════════════════════════════
 function updateCounts() {
-  [['section-2627','grid-2627'],['section-2728','grid-2728'],['section-past','grid-past']].forEach(([secId, gridId]) => {
+  [['section-2627','grid-2627'],['section-2728','grid-2728'],['section-2829','grid-2829'],['section-past','grid-past']].forEach(([secId, gridId]) => {
     const sec = document.getElementById(secId);
     if (!sec) return;
     const visible = sec.querySelectorAll('.conf-card:not(.hidden)').length;
@@ -1633,22 +1854,21 @@ function updateCounts() {
 // ══════════════════════════════════════════════════════════════
 // VIEW TOGGLE
 // ══════════════════════════════════════════════════════════════
-document.getElementById('btn-grid').addEventListener('click', () => {
-  currentView = 'grid';
-  document.getElementById('btn-grid').classList.add('active');
-  document.getElementById('btn-list').classList.remove('active');
-  document.getElementById('grid-view').classList.remove('hidden');
-  document.getElementById('list-view').classList.remove('active');
-});
-
-document.getElementById('btn-list').addEventListener('click', () => {
-  currentView = 'list';
-  document.getElementById('btn-list').classList.add('active');
-  document.getElementById('btn-grid').classList.remove('active');
-  document.getElementById('grid-view').classList.add('hidden');
-  document.getElementById('list-view').classList.add('active');
-  applyFilter(currentFilter); // re-apply current filter to list
-});
+function setView(view) {
+  currentView = view === 'grid' ? 'grid' : 'list';
+  [['grid','btn-grid'],['date','btn-list'],['deadline','btn-deadlines']].forEach(([v, id]) =>
+    document.getElementById(id).classList.toggle('active', v === view));
+  document.getElementById('grid-view').classList.toggle('hidden', view !== 'grid');
+  document.getElementById('list-view').classList.toggle('active', view !== 'grid');
+  if (view !== 'grid') {
+    listMode = view;
+    renderList();
+    applyFilter(currentFilter); // re-apply current filter to the rebuilt list
+  }
+}
+document.getElementById('btn-grid').addEventListener('click', () => setView('grid'));
+document.getElementById('btn-list').addEventListener('click', () => setView('date'));
+document.getElementById('btn-deadlines').addEventListener('click', () => setView('deadline'));
 
 // ══════════════════════════════════════════════════════════════
 // FILTER BUTTONS

@@ -129,3 +129,19 @@ test('sidebar calendar rolls 18 months from the current month', () => {
   assert.equal(later.start.toDateString(), new Date(2027, 0, 1).toDateString());
   assert.equal(later.end.toDateString(), new Date(2028, 5, 30).toDateString());
 });
+
+test('By Deadline view lists open calls first, soonest closing first, and leaves out past meetings', () => {
+  const { context } = load();
+  context.statusNow = new Date('2026-12-02T20:00:00Z');
+  vm.runInContext("statusNow = new Date('2026-12-02T20:00:00Z')", context);
+  const rows = context.listRowsByDeadline();
+  const statuses = rows.map(([group]) => group);
+  const firstNonOpen = statuses.findIndex(g => g !== 'dl-open');
+  assert.ok(firstNonOpen > 0, 'open calls come first');
+  assert.ok(statuses.slice(firstNonOpen).every(g => g !== 'dl-open'));
+  const open = rows.filter(([g]) => g === 'dl-open').map(([, , c]) => context.closeTime(c));
+  const times = Array.from(open);
+  assert.deepEqual(times, [...times].sort((a, b) => a - b));
+  assert.equal(rows[0][2].id, 'iars-socca-2027');
+  assert.ok(rows.every(([, , c]) => c.ay !== 'past'));
+});

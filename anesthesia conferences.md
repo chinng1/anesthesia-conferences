@@ -55,6 +55,20 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 | [ASRA Pain Medicine 2027](https://asra.com/events-education/pain-medicine-meeting) | Nov 18–20, 2027 | Atlanta, GA | TBD — typically Aug 2027 | TBD |
 | [SPA-AAP Pediatric Anesthesiology 2028](https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/) | Mar 16–20, 2028 | Gaylord National Resort & Convention Center, Oxon Hill, MD | TBD — typically late Oct 2027 | TBD |
 | [AUA Annual Meeting 2028](https://www.auahq.org/future-meetings) | Mar 24–26, 2028 | UCLA Luskin Conference Center, Los Angeles, CA | TBD — typically opens Sept 2027 | TBD |
+| [CSA Winter Conference 2028](https://csahq.org/events/) | Jan 31 – Feb 4, 2028 | Grand Wailea, Maui, HI | No abstract call verified — CME conference | TBD |
+| [CCAS Annual Meeting 2028](https://ccasociety.org/meetings/upcoming/) | Mar 15, 2028 | Gaylord National Resort & Convention Center, Oxon Hill, MD | TBD — typically late October 2027 | TBD |
+| [SEA Spring Meeting 2028](https://www.seahq.org/upcoming-meetings) | Mar 31 – Apr 2, 2028 | The Woodlands Resort, The Woodlands, TX | TBD — typically early fall 2027 | TBD |
+| [SCCM Critical Care Congress 2028](https://www.sccm.org/annual-congress/future-congress-dates) | Apr 9–11, 2028 | Baltimore, MD — venue TBD | TBD — typically early September 2027 | TBD |
+| [IARS / SOCCA Annual Meeting 2028](https://meetings.iars.org/past-future-meetings/future/) | Apr 21–23, 2028 | Anaheim Marriott, Anaheim, CA | TBD — typically early December 2027 | TBD |
+| [SOAP 60th Annual Meeting 2028](https://www.soap.org/future-meetings) | Apr 27–30, 2028 | El Conquistador Resort, Fajardo, Puerto Rico | 2028 abstract call and deadline not yet announced | TBD |
+| [ASRA Regional & Acute Pain 2028](https://asra.com/events-education/event-item/2028/05/18/events/53rd-annual-regional-anesthesiology-and-pain-medicine-meeting) | May 18–20, 2028 | JW Marriott Tampa Water Street & Marriott Tampa Water Street, Tampa, FL | TBD — typically early February 2028 | TBD |
+
+### AY 2028–29 (dates announced early)
+
+| Conference | Dates | Location | Abstract Deadline | Status |
+|---|---|---|---|---|
+| [ANESTHESIOLOGY 2028](https://www.asahq.org/annualmeeting/attend/futuredates) | Oct 20–24, 2028 | Chicago, IL — venue TBD | TBD — scientific abstracts typically January–March 2028 | TBD |
+| [CSA Fall Conference 2028](https://csahq.org/events/) | Nov 13–17, 2028 | Fairmont Orchid, Big Island, HI | No abstract call verified — CME conference | TBD |
 
 ### Past Meetings (AY 2025–26 and fall 2026)
 
@@ -77,7 +91,13 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 | [IARS / SOCCA 2026](https://meetings.iars.org/) | May 1–3, 2026 | Fairmont The Queen Elizabeth, Montreal, Canada | Dec 5, 2025 (late-breaking Jan 19, 2026) | CLOSED |
 | [SAMBA Annual Meeting 2026](https://www.sambahq.org/) | May 13–16, 2026 | Gaylord National Resort, Washington, DC | ~Feb 2026 | CLOSED |
 
-### December 2 refresh notes
+### December 2 refresh notes (calendar and views)
+
+- Added 9 meetings whose dates the societies have already published: CSA Winter 2028, CCAS 2028, SEA Spring 2028, SCCM 2028, IARS/SOCCA 2028, SOAP 2028, ASRA Regional 2028, ANESTHESIOLOGY 2028, CSA Fall 2028. New AY 2028–29 section on the page.
+- Not yet announced for 2028: STA, SCA, CSA Annual, SAMBA, WARC. Also announced but not yet listed: IARS 2029 (May 4–6, Washington, DC), ASA 2029 (Oct 19–23, San Diego).
+- Sidebar calendar: it always covered 18 months, but only ~5 months fit on a laptop screen and macOS hid the scrollbar. The scrollbar is now always visible, with a "Scroll for more months (through …)" hint.
+- New "By Deadline" view; open-deadline banners at the top now link to each submission page; subtitle now says Residents and Fellows.
+
 
 - Worked through the December monthly check ([issue #2](https://github.com/chinng1/anesthesia-conferences/issues/2)).
 - STA 2027: the call page now shows an extended deadline of November 22, 2026, which has passed. Changed to CLOSED.
@@ -113,13 +133,13 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 ## Website Features
 - Filter bar by subspecialty: General, Cardiac, Pediatric, Regional/Pain, Critical Care, Trauma, Education, Technology, Ambulatory, Resident-Focused
 - "Open Now" filter, status badges, submission links, and alert banner derive their state from saved opening and closing dates. They refresh on page load, every 30 seconds, and when the page regains focus or visibility. Confirmed future openings show NOT YET OPEN; unconfirmed calls remain TBD.
-- Alert banner at top for open deadlines with animated indicator
 - Status badges: OPEN (green), NOT YET OPEN / TBD (blue), CLOSED (gray). An expired award-only cutoff asks readers to verify general submissions.
 - Past cycle section for year-ahead planning
 - Print-friendly CSS for PDF export
 - **Left sidebar calendar** — rolling: mini monthly calendars start at the viewer's current month and show 18 months (`CAL_MONTHS`), so the range never needs manual edits; includes conferences and dated abstract deadlines in that range across academic years; conference dates filled in conference color, abstract deadline days marked with a red dot; color legend below. The monthly check warns when the latest listed meeting is under 12 months away, meaning the next academic year needs adding.
 - **Clickable calendar dates** — clicking a highlighted date switches to Cards view, scrolls to the conference card, and flashes a 3.5s teal glow highlight around it; active filters that would hide the card are cleared automatically
-- **List by Date view** — toggle between Cards and List views; list is sorted chronologically with academic year section headers, all filters apply to both views
+- **Views** — Cards; List by Date (chronological, grouped by academic year); By Deadline (open calls closing soonest first, then confirmed openings, then not-yet-announced, then closed; past meetings left out). All filters apply to every view.
+- **Open-deadline banners** link to each meeting's abstract submission page (or its meeting page when there is no submission link).
 - **Single JS data source** — all conference data lives in one `CONFERENCES` array; calendar, list, and cards all render from it so nothing gets out of sync
 
 ---
