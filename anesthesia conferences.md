@@ -147,11 +147,32 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 ## Maintenance
 - **Recommended update cadence:** Each July 1, plus a September check (many fall deadlines land Sept–Dec)
 - **Live site:** https://chinng1.github.io/anesthesia-conferences/ (GitHub Pages, repo `chinng1/anesthesia-conferences`). Every push to `main` republishes it within about a minute.
+- **Site layout notes:** View buttons (Cards, List by Date, By Deadline) sit at the front of the controls bar so they stay visible on narrow windows. The sidebar calendar shows 18 months from the current month in a scrolling panel; on a laptop only ~5 months are visible at once, so the scrollbar is kept visible with a "Scroll for more months" hint.
 - **Monthly check:** `.github/workflows/monthly-check.yml` runs on the 1st of each month, plus the 15th from September through December (7–8 AM Pacific). It runs the tests and `check_conferences.cjs`, then opens a GitHub issue listing open calls, calls closing within 8 weeks, finished meetings, TBD calls for meetings within 9 months, the 10 least recently verified entries, and broken links. It never edits `index.html`. **Treat every row as "verify on the official page", not as an instruction:** the check only compares the page against itself and cannot see a society moving or extending a deadline. Run it any time from the repo's Actions tab, or locally with `node check_conferences.cjs` (`--no-links` for a fast run, `--today YYYY-MM-DD` to preview a date).
 - **`lastVerified`:** each current conference has `lastVerified: [y,m,d]`, the date it was last checked against the official page. Set it to today on every entry you check, including ones where nothing changed. The report's "Least recently verified" list rotates through entries nothing else flags, so all of them get re-checked over a few months.
 - **How to update:** Ask Claude to work through the latest check issue and re-search society websites, edit `index.html`, update "Last updated", then commit and push.
 
-### Automatic status maintenance
+### How to work a check issue
+
+1. Open the issue GitHub emailed you (or the repo's Issues tab) and ask Claude to "work through the latest conference check issue."
+2. For every row, open the official page and confirm it. Rows are prompts to verify, not edits to apply. If a site blocks automated tools, use a normal browser.
+3. Edit `index.html`: dates, deadlines, status fields, links. Set `lastVerified` to today on **every** entry checked, including unchanged ones.
+4. Move finished meetings to `ay: 'past'`. Add newly announced meetings (copy a similar entry; use `ay: '2028-29'` for July 2028 onward).
+5. Update "Last updated" in the page header and add a dated refresh-notes entry below.
+6. Run `node --test tests/abstract-status.test.cjs`, commit, push, and close the issue with a short summary.
+
+### Carry-over for the next checks (Dec 15, 2026 and Jan 1, 2027)
+
+- **Dec 15:** AUA closes Dec 17, 11:59 PM EST; remind residents. IARS/SOCCA closed Dec 6.
+- **Jan 1:** ANESTHESIOLOGY 2027 scientific abstracts open **Jan 5**; confirm on asahq.org/annualmeeting/education/submissions. ASRA Regional closes Feb 3 and CSA Annual Feb 8; remind residents.
+- **Still unannounced 2027 calls:** SAMBA, SOAP, ESRA, PAINWeek, SNACC; WARC 2027 has no dates. SAMBA's 2026 call closed in February, so a SAMBA 2027 call is likely soon.
+- **PAINWeek:** painweek.org has shown a maintenance page since at least Nov 13. If it is still down, look for another official source or note it on the entry.
+- **2028 meetings not yet announced:** STA, SCA, CSA Annual, SAMBA, WARC (Loma Linda reportedly hosts 2028; unconfirmed). Check each society's events page.
+- **Announced but not listed yet:** IARS 2029 (May 4–6, Washington, DC) and ASA 2029 (Oct 19–23, San Diego). Add them when AY 2029–30 nears the 18-month calendar (around spring 2027 for fall 2028 coverage; 2029 meetings around mid-2027).
+- **February check:** STA (Jan 14–17) and CSA Winter (Jan 18–22) will be over; move them to past.
+- **Rotation:** 23 entries still carry the Sep 22 `lastVerified`; work through the "Least recently verified" list each month.
+
+
 
 - `abstractStatus` is the last verified status; do not edit it just to advance the clock.
 - Add `abstractOpensOn: [year, month, day]` for a confirmed opening date, or `abstractOpensAt` with an explicit ISO UTC offset for a timed opening. ASA scientific abstracts open January 5, 2027; SCA opens September 15, 2026.
