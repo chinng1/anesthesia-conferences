@@ -6,7 +6,8 @@ name: Monthly conference check
 
 on:
   schedule:
-    - cron: '0 15 1 * *'   # 1st of every month, 15:00 UTC (7-8 am Pacific)
+    - cron: '0 15 1 * *'      # 1st of every month, 15:00 UTC (7-8 am Pacific)
+    - cron: '0 15 15 9-12 *'  # extra mid-month run Sep-Dec, when most deadlines land
   workflow_dispatch:
 
 permissions:
@@ -28,4 +29,4 @@ jobs:
       - name: Open issue with the report
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Conference check — $(date -u +'%B %Y')" --body-file report.md
+        run: gh issue create --title "Conference check — $(date -u +'%B %-d, %Y')" --body-file report.md

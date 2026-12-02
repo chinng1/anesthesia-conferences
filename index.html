@@ -432,6 +432,8 @@
 // abstractClosesAt uses an explicit ISO timestamp when a cutoff time is published.
 // Date-only boundaries use abstractTimeZone, default America/Los_Angeles (UCSF).
 // ay: '2026-27' | '2027-28' | 'past'
+// lastVerified: [y,m,d] when the entry was last checked against the official page;
+//   the monthly check lists the least recently verified entries for review.
 // ══════════════════════════════════════════════════════════════
 const CONFERENCES = [
 
@@ -526,6 +528,8 @@ const CONFERENCES = [
   },
   {
     id: 'sta-2027',
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: 'STA',
     name: 'STA Annual Meeting 2027',
     society: 'Society for Technology in Anesthesia',
@@ -544,6 +548,8 @@ const CONFERENCES = [
   },
   {
     id: 'csa-winter-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: 'CSA Winter',
     name: 'CSA Winter Conference 2027',
     society: 'California Society of Anesthesiologists',
@@ -561,6 +567,8 @@ const CONFERENCES = [
   },
   {
     id: 'ccas-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abstractConfirmedOpenOn: [2026,9,22],
     abstractClosesAt: '2026-10-26T12:00:00-04:00', // Noon Eastern Time (EDT).
     abbr: 'CCAS',
@@ -581,6 +589,8 @@ const CONFERENCES = [
   },
   {
     id: 'spa-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abstractConfirmedOpenOn: [2026,9,22],
     abstractClosesAt: '2026-10-26T12:00:00-05:00', // Organizer explicitly specifies EST.
     abbr: 'SPA-AAP',
@@ -600,6 +610,8 @@ const CONFERENCES = [
   },
   {
     id: 'aua-2027',
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: 'AUA',
     name: 'AUA Annual Meeting 2027',
     society: 'Association of University Anesthesiologists',
@@ -621,6 +633,8 @@ const CONFERENCES = [
   },
   {
     id: 'sca-2027',
+
+    lastVerified: [2026,11,13], // date the entry was last checked against the official page
     abstractOpensOn: [2026,9,15],
     abstractTimeZone: 'America/New_York',
     abstractClosesAt: '2026-12-01T23:59:00-05:00',
@@ -642,6 +656,8 @@ const CONFERENCES = [
   },
   {
     id: 'csa-annual-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abstractConfirmedOpenOn: [2026,9,22],
     abbr: 'CSA Annual',
     name: 'CSA Annual Conference 2027',
@@ -661,6 +677,8 @@ const CONFERENCES = [
   },
   {
     id: 'sea-spring-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abstractConfirmedOpenOn: [2026,9,22],
     abstractClosesAt: '2026-09-30T23:59:00-04:00',
     abbr: 'SEA Spring',
@@ -680,6 +698,8 @@ const CONFERENCES = [
   },
   {
     id: 'warc-2027',
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: 'WARC',
     name: 'WARC 2027',
     society: 'Western Anesthesia Residents\' Conference — 64th Annual',
@@ -698,6 +718,8 @@ const CONFERENCES = [
   },
   {
     id: 'iars-socca-2027',
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abstractConfirmedOpenOn: [2026,9,22],
     abstractClosesAt: '2026-12-06T23:59:00-08:00',
     abbr: 'IARS / SOCCA',
@@ -717,6 +739,8 @@ const CONFERENCES = [
   },
   {
     id: 'samba-2027',
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: 'SAMBA',
     name: 'SAMBA Annual Meeting 2027',
     society: 'Society for Ambulatory Anesthesia — 42nd Annual',
@@ -734,6 +758,8 @@ const CONFERENCES = [
   },
   {
     id: 'asra-regional-2027',
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: 'ASRA Regional',
     name: 'ASRA Regional & Acute Pain 2027',
     society: 'American Society of Regional Anesthesia & Pain Medicine — 52nd Annual',
@@ -756,6 +782,8 @@ const CONFERENCES = [
   // ─── AY 2027-28 ────────────────────────────────────────────
   {
     id: 'spa-fall-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: 'SPA Fall',
     name: 'SPA 41st Annual Meeting 2027',
     society: 'Society for Pediatric Anesthesia',
@@ -774,6 +802,8 @@ const CONFERENCES = [
   },
   {
     id: 'asa-2027',
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abstractOpensOn: [2027,1,5],
     abbr: 'ASA',
     name: 'ANESTHESIOLOGY 2027',
@@ -792,6 +822,8 @@ const CONFERENCES = [
   },
   {
     id: 'sea-fall-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: 'SEA Fall',
     name: 'SEA Fall Meeting 2027',
     society: 'Society for Education in Anesthesia',
@@ -810,6 +842,8 @@ const CONFERENCES = [
   },
   {
     id: 'csa-fall-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: 'CSA Fall',
     name: 'CSA Fall Conference 2027',
     society: 'California Society of Anesthesiologists',
@@ -827,6 +861,8 @@ const CONFERENCES = [
   },
   {
     id: 'asra-pain-2027',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: 'ASRA Pain',
     name: 'ASRA Pain Medicine 2027',
     society: 'American Society of Regional Anesthesia & Pain Medicine — 26th Annual',
@@ -844,6 +880,8 @@ const CONFERENCES = [
   },
   {
     id: 'aua-2028',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: 'AUA',
     name: 'AUA Annual Meeting 2028',
     society: 'Association of University Anesthesiologists',
@@ -862,6 +900,8 @@ const CONFERENCES = [
   },
   {
     id: 'spa-2028',
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: 'SPA-AAP',
     name: 'SPA-AAP Pediatric Anesthesiology 2028',
     society: 'Society for Pediatric Anesthesia / American Academy of Pediatrics',
@@ -898,6 +938,8 @@ const CONFERENCES = [
   },
   {
     id: "sccm-2027",
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: "SCCM",
     name: "SCCM Critical Care Congress 2027",
     society: "Society of Critical Care Medicine",
@@ -916,6 +958,8 @@ const CONFERENCES = [
   },
   {
     id: "soap-2027",
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: "SOAP",
     name: "SOAP 59th Annual Meeting 2027",
     society: "Society for Obstetric Anesthesia and Perinatology",
@@ -934,6 +978,8 @@ const CONFERENCES = [
   },
   {
     id: "csa-summer-2027",
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: "CSA Summer",
     name: "CSA Summer Conference 2027",
     society: "California Society of Anesthesiologists",
@@ -952,6 +998,8 @@ const CONFERENCES = [
   },
   {
     id: "esra-2027",
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: "ESRA",
     name: "ESRA 44th Annual Congress 2027",
     society: "European Society of Regional Anaesthesia and Pain Therapy",
@@ -970,6 +1018,8 @@ const CONFERENCES = [
   },
   {
     id: "painweek-2027",
+
+    lastVerified: [2026,9,22], // date the entry was last checked against the official page
     abbr: "PAINWeek",
     name: "PAINWeek National Conference 2027",
     society: "PAINWeek",
@@ -988,6 +1038,8 @@ const CONFERENCES = [
   },
   {
     id: "snacc-2027",
+
+    lastVerified: [2026,12,2], // date the entry was last checked against the official page
     abbr: "SNACC",
     name: "SNACC Annual Meeting 2027",
     society: "Society for Neuroscience in Anesthesiology and Critical Care",
