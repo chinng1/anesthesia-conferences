@@ -82,8 +82,21 @@
       top: 43px; /* height of controls bar */
       height: calc(100vh - 43px);
       overflow-y: auto;
-      padding: .75rem .6rem 1.5rem;
+      padding: .75rem .6rem 0;
+      scrollbar-width: thin;                 /* Firefox */
+      scrollbar-color: #94a3b8 transparent;
     }
+    /* Keep the scrollbar visible (macOS hides it by default), so it is clear more months follow. */
+    .sidebar::-webkit-scrollbar { width: 8px; }
+    .sidebar::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 4px; }
+    .sidebar::-webkit-scrollbar-track { background: #f1f5f9; }
+    .cal-more {
+      position: sticky; bottom: 0; margin: 0 -.6rem; padding: 1.4rem .6rem .55rem;
+      background: linear-gradient(to bottom, rgba(255,255,255,0), #fff 45%);
+      font-size: .68rem; font-weight: 700; color: var(--navy); text-align: center;
+      cursor: pointer; transition: opacity .2s;
+    }
+    .cal-more.done { opacity: 0; pointer-events: none; }
     .sidebar-title {
       font-size: .65rem; font-weight: 800; text-transform: uppercase;
       letter-spacing: .1em; color: var(--navy); margin-bottom: .5rem;
@@ -341,10 +354,11 @@
 <div class="app-body">
 
   <!-- ══ SIDEBAR CALENDAR ══ -->
-  <aside class="sidebar">
+  <aside class="sidebar" id="sidebar">
     <div class="sidebar-title" id="calendar-title">Calendar</div>
     <div id="sidebar-calendar"></div>
     <div class="sidebar-legend" id="sidebar-legend"></div>
+    <div class="cal-more" id="cal-more" title="Scroll the calendar">↓ Scroll for more months</div>
   </aside>
 
   <!-- ══ MAIN CONTENT ══ -->
@@ -1452,6 +1466,8 @@ function renderCalendar() {
   }
   document.getElementById('calendar-title').textContent =
     `${MONTH_NAMES[start.getMonth()]} ${start.getFullYear()}–${MONTH_NAMES[end.getMonth()]} ${end.getFullYear()} Calendar`;
+  document.getElementById('cal-more').textContent =
+    `↓ Scroll for more months (through ${MONTH_NAMES[end.getMonth()]} ${end.getFullYear()})`;
 
   let html = '';
   months.forEach(([yr, mo]) => {
@@ -1668,6 +1684,21 @@ function scrollToCard(id) {
   card.addEventListener('animationend', () => card.classList.remove('card-flash'), { once: true });
 }
 
+// Hide the "scroll for more" hint once the calendar is scrolled to the end (or fits without scrolling).
+function updateCalMoreHint() {
+  const sb = document.getElementById('sidebar');
+  const hint = document.getElementById('cal-more');
+  if (!sb || !hint || !hint.classList) return;
+  hint.classList.toggle('done', sb.scrollTop + sb.clientHeight >= sb.scrollHeight - 8);
+}
+const sidebarEl = document.getElementById('sidebar');
+if (sidebarEl) {
+  sidebarEl.addEventListener('scroll', updateCalMoreHint);
+  window.addEventListener('resize', updateCalMoreHint);
+  document.getElementById('cal-more').addEventListener('click', () =>
+    sidebarEl.scrollBy({ top: sidebarEl.clientHeight * 0.8, behavior: 'smooth' }));
+}
+
 document.getElementById('sidebar-calendar').addEventListener('click', e => {
   const cell = e.target.closest('[data-conf-ids]');
   if (!cell) return;
@@ -1689,6 +1720,7 @@ function refreshTimeSensitiveUI(now = new Date()) {
   renderGrids();
   renderList();
   renderCalendar();
+  updateCalMoreHint();
   applyFilter(currentFilter); // Preserve the selected filter and view after a status changes.
 }
 
