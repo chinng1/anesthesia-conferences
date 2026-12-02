@@ -86,6 +86,7 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 - SAMBA, SOAP, ESRA, and WARC 2027 calls are still unannounced; left as TBD.
 - snacc.org drops automated requests but loads normally in a browser; the check now reports such connection drops as blocked, not broken.
 - Rewrote two tests so they no longer depend on the current month's data.
+- Browser link audit: all links load except painweek.org, which shows a "scheduled maintenance" page (HTTP 503) and has since at least November 13. The check no longer treats 503 as bot blocking, so it will keep flagging this until the site returns.
 
 ### November 13 refresh notes
 
