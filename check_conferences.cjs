@@ -126,6 +126,8 @@ async function checkUrl(url, timeoutMs = 20000) {
       if (method === 'HEAD') continue;
       const reason = err.cause?.code || err.cause?.message || err.name || String(err);
       if (/CERT|SSL|TLS/i.test(reason)) return ['blocked', 'certificate problem (usually opens fine in a browser)'];
+      // Some sites (e.g. snacc.org) drop automated requests without replying but open fine in a browser.
+      if (/SOCKET|ECONNRESET|other side closed/i.test(reason)) return ['blocked', 'server closed the connection on an automated request'];
       return ['broken', String(reason).slice(0, 100)];
     }
   }

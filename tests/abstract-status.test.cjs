@@ -68,10 +68,15 @@ test('unknown openings never become open merely because a deadline is in the fut
 });
 
 test('award cutoff requires verification; completed meetings and recorded closures remain closed', () => {
-  const { status } = load();
-  assert.equal(status('sta-2027', '2026-11-15T20:00:00Z'), 'open');
-  assert.equal(status('sta-2027', '2026-11-16T08:00:00Z'), 'tbd');
-  assert.equal(status('sta-2027', '2027-01-18T08:00:00Z'), 'closed');
+  const { context, status } = load();
+  // Synthetic entry, so the rule stays tested whatever the current data holds.
+  const award = { abstractStatus: 'open', abstractConfirmedOpenOn: [2026,9,22], abstractDeadlineKind: 'award',
+    abstractDeadline: [2026,11,15], end: [2027,1,17] };
+  const at = t => context.getAbstractStatus(award, new Date(t));
+  assert.equal(at('2026-11-15T20:00:00Z'), 'open');
+  assert.equal(at('2026-11-16T08:00:00Z'), 'tbd');
+  assert.equal(at('2027-01-18T08:00:00Z'), 'closed');
+  assert.equal(status('sta-2027', '2026-11-20T12:00:00Z'), 'closed');
   assert.equal(status('sccm-2027', '2026-09-22T12:00:00Z'), 'closed');
 });
 
@@ -105,8 +110,10 @@ test('Open Now filter uses the derived status on cards and list rows', () => {
   }));
   context.document.querySelectorAll = selector => ['.conf-card', '#list-tbody tr'].includes(selector) ? rows : [];
   context.applyFilter('open');
-  assert.deepEqual(rows.filter(r => !r.classList.hidden).map(r => r.dataset.abstract), ['open', 'open']);
-  assert.deepEqual(rows.filter(r => !r.classList['list-hidden']).map(r => r.dataset.abstract), ['open', 'open']);
+  const nOpen = rows.filter(r => r.dataset.abstract === 'open').length;
+  assert.ok(nOpen > 0);
+  assert.deepEqual(rows.filter(r => !r.classList.hidden).map(r => r.dataset.abstract), Array(nOpen).fill('open'));
+  assert.deepEqual(rows.filter(r => !r.classList['list-hidden']).map(r => r.dataset.abstract), Array(nOpen).fill('open'));
 });
 
 test('sidebar calendar rolls 18 months from the current month', () => {
