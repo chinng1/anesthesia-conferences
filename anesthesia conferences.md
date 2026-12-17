@@ -30,12 +30,12 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 | [CCAS Annual Meeting 2027](https://ccasociety.org/meetings/upcoming/) | Mar 4, 2027 | Atlantis Paradise Island, Nassau, Bahamas | October 26, 2026 (Noon ET) | OPEN |
 | [SPA-AAP Pediatric Anesthesiology 2027](https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/) | Mar 5–7, 2027 | Atlantis Paradise Island, Nassau, Bahamas | October 26, 2026 (Noon EST) | OPEN |
 | [SCCM Critical Care Congress 2027](https://www.sccm.org/annual-congress/future-congress-dates) | Mar 14–16, 2027 | San Diego Convention Center, San Diego, CA | September 3, 2026 (11:59 PM Central) | CLOSED |
-| [AUA Annual Meeting 2027](https://www.auahq.org/2027-annual-meeting) | Apr 2–4, 2027 | TMC3 Collaborative Building (Helix Hall), Houston, TX | December 17, 2026 (11:59 PM EST) | OPEN |
+| [AUA Annual Meeting 2027](https://www.auahq.org/2027-annual-meeting) | Apr 2–4, 2027 | TMC3 Collaborative Building (Helix Hall), Houston, TX | January 4, 2027 (11:59 PM EST) | OPEN |
 | [SCA Annual Meeting 2027](https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/) | Apr 8–11, 2027 | Bellagio, Las Vegas, NV | December 1, 2026 (11:59 PM EST) | OPEN |
 | [CSA Annual Conference 2027](https://csahq.org/events/csa-2027-annual-anesthesia-conference-and-board-meeting/) | Apr 8–11, 2027 | Disneyland Resort, Anaheim, CA | February 8, 2027 | OPEN |
 | [SEA Spring Meeting 2027](https://www.seahq.org/call-for-abstracts) | Apr 16–18, 2027 | Renaissance Minneapolis Hotel, The Depot, Minneapolis, MN | September 30, 2026 (11:59 PM ET) | OPEN |
 | [IARS / SOCCA Annual Meeting 2027](https://meetings.iars.org/) | Apr 30, 2027 – May 2, 2027 | Hilton Chicago, Chicago, IL | December 6, 2026 (11:59 PM PST) | OPEN |
-| [SAMBA Annual Meeting 2027](https://www.sambahq.org/events/samba-2027-annual-meeting) | May 6–8, 2027 | Hyatt Regency Savannah, Savannah, GA | TBD — check sambahq.org (2026 call closed in February) | TBD |
+| [SAMBA Annual Meeting 2027](https://www.sambahq.org/events/samba-2027-annual-meeting) | May 6–8, 2027 | Hyatt Regency Savannah, Savannah, GA | February 17, 2027 (11:59 PM ET; SAMBA members only) | OPEN |
 | [ASRA Regional & Acute Pain 2027](https://asra.com/events-education/ra-acute-meeting) | May 13–15, 2027 | Marriott Marquis Houston, Houston, TX | February 3, 2027 (11:59 PM ET; no extensions) | OPEN |
 | [SOAP 59th Annual Meeting 2027](https://www.soap.org/future-meetings) | May 20–23, 2027 | Westin Rancho Mirage Golf Resort & Spa, Rancho Mirage, CA | 2027 abstract call and deadline not yet announced | TBD |
 | [WARC 2027](https://www.asahq.org/education-and-career/asa-resident-component/meetings-and-events) | Dates TBD | Virginia Mason listed as 2027 host; venue TBD | Dates and abstract deadline not yet confirmed | TBD |
@@ -46,7 +46,7 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 |---|---|---|---|---|
 | [CSA Summer Conference 2027](https://csahq.org/events/csa-2027-summer-anesthesia-conference/) | Jul 12–16, 2027 | Four Seasons Resort Oahu at Ko Olina, Oahu, HI | No abstract call verified — CME conference | TBD |
 | [ESRA 44th Annual Congress 2027](https://esraeurope.org/meetings/?meeting_type=esra-events) | Sep 1–4, 2027 | Bologna, Italy — venue TBD | 2027 abstract call and deadline not yet announced | TBD |
-| [PAINWeek National Conference 2027](https://www.painweek.org/) | Sep 7–10, 2027 | Venue and city not yet confirmed on the 2027 announcement | 2027 abstract call and deadline not yet announced | TBD |
+| [PAINWeek National Conference 2027](https://www.painweek.org/) | Sep 7–10, 2027 | The Cosmopolitan of Las Vegas, Las Vegas, NV | Call for presentations expected late January 2027; deadline not yet announced | TBD |
 | [SNACC Annual Meeting 2027](https://snacc.org/meetings/future-meetings/) | Sep 9–11, 2027 | Paradise Point Resort & Spa, San Diego, CA | 2027 abstract call and deadline not yet announced | TBD |
 | [SPA 41st Annual Meeting 2027](https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/) | Oct 15, 2027 | Boston, MA | TBD — call typically opens spring 2027 | TBD |
 | [ANESTHESIOLOGY 2027](https://www.asahq.org/annualmeeting/attend/futuredates) | Oct 15–19, 2027 | Boston, MA | Submissions Jan 5 – March 30, 2027 | TBD |
@@ -69,6 +69,8 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 |---|---|---|---|---|
 | [ANESTHESIOLOGY 2028](https://www.asahq.org/annualmeeting/attend/futuredates) | Oct 20–24, 2028 | Chicago, IL — venue TBD | TBD — scientific abstracts typically January–March 2028 | TBD |
 | [CSA Fall Conference 2028](https://csahq.org/events/) | Nov 13–17, 2028 | Fairmont Orchid, Big Island, HI | No abstract call verified — CME conference | TBD |
+| [SPA 42nd Annual Meeting 2028](https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/) | Oct 20, 2028 | Chicago, IL — venue TBD | TBD — call typically opens spring 2028 | TBD |
+| [SEA Fall Meeting 2028](https://www.seahq.org/upcoming-meetings) | Nov 9, 2028 | Swissôtel Chicago, Chicago, IL | TBD — check seahq.org | TBD |
 
 ### Past Meetings (AY 2025–26 and fall 2026)
 
@@ -90,6 +92,14 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 | [SEA Spring Meeting 2026](https://www.seahq.org/) | Apr 24–26, 2026 | Live! by Loews, St. Louis, MO | ~January 26, 2026 | CLOSED |
 | [IARS / SOCCA 2026](https://meetings.iars.org/) | May 1–3, 2026 | Fairmont The Queen Elizabeth, Montreal, Canada | Dec 5, 2025 (late-breaking Jan 19, 2026) | CLOSED |
 | [SAMBA Annual Meeting 2026](https://www.sambahq.org/) | May 13–16, 2026 | Gaylord National Resort, Washington, DC | ~Feb 2026 | CLOSED |
+
+### December 17 refresh notes (mid-month check)
+
+- AUA 2027 deadline moved to **January 4, 2027, 11:59 PM EST** (auahq.org/2027-annual-meeting; it was December 17). Decisions now February 2027.
+- SAMBA 2027 call is open: **February 17, 2027, 11:59 PM ET**, SAMBA members only, via sambahq.org/2027-abstract-submission. Changed from TBD to OPEN.
+- PAINWeek is back online: 2027 is at The Cosmopolitan of Las Vegas; the call for presentations form is expected toward the end of January.
+- Added SPA 42nd Annual Meeting 2028 (Oct 20, Chicago) and SEA Fall 2028 (Nov 9, Chicago) to AY 2028–29.
+- Re-confirmed on official pages: CSA Annual (Feb 8), ASRA Regional (Feb 3, no extensions), ANESTHESIOLOGY 2027 (Jan 5 – Mar 30), SOAP/ESRA/SNACC (no 2027 call yet), WARC (still TBD), and the dates of CSA Winter/Fall 2027, CCAS, SPA-AAP, SPA Fall, SEA Spring/Fall, ASRA Pain, AUA 2028, STA, SCA, and the 2028 SPA-AAP, CCAS, SEA Spring, CSA Winter/Fall, ASA and SOAP entries. `lastVerified` set to Dec 17 on all of them.
 
 ### December 2 refresh notes (calendar and views)
 
@@ -161,16 +171,16 @@ Checked December 2, 2026. TBD means the organizer has not provided confirmed sub
 5. Update "Last updated" in the page header and add a dated refresh-notes entry below.
 6. Run `node --test tests/abstract-status.test.cjs`, commit, push, and close the issue with a short summary.
 
-### Carry-over for the next checks (Dec 15, 2026 and Jan 1, 2027)
+### Carry-over for the next checks (Jan 1 and Feb 1, 2027)
 
-- **Dec 15:** AUA closes Dec 17, 11:59 PM EST; remind residents. IARS/SOCCA closed Dec 6.
-- **Jan 1:** ANESTHESIOLOGY 2027 scientific abstracts open **Jan 5**; confirm on asahq.org/annualmeeting/education/submissions. ASRA Regional closes Feb 3 and CSA Annual Feb 8; remind residents.
-- **Still unannounced 2027 calls:** SAMBA, SOAP, ESRA, PAINWeek, SNACC; WARC 2027 has no dates. SAMBA's 2026 call closed in February, so a SAMBA 2027 call is likely soon.
-- **PAINWeek:** painweek.org has shown a maintenance page since at least Nov 13. If it is still down, look for another official source or note it on the entry.
+- **Jan 1:** AUA closes **Jan 4**, 11:59 PM EST; remind residents. ANESTHESIOLOGY 2027 scientific abstracts open **Jan 5**; confirm on asahq.org/annualmeeting/education/submissions. ASRA Regional closes Feb 3, CSA Annual Feb 8, SAMBA Feb 17; remind residents.
+- **Late January:** PAINWeek's 2027 call for presentations should open; add the deadline when it posts.
+- **Still unannounced 2027 calls:** SOAP, ESRA, SNACC; WARC 2027 has no dates (the ASA resident-component page lists WARC as TBD).
+- **SNACC links:** snacc.org drops automated requests (HTTP/2 stream errors); the pages load fine in a browser.
 - **2028 meetings not yet announced:** STA, SCA, CSA Annual, SAMBA, WARC (Loma Linda reportedly hosts 2028; unconfirmed). Check each society's events page.
 - **Announced but not listed yet:** IARS 2029 (May 4–6, Washington, DC) and ASA 2029 (Oct 19–23, San Diego). Add them when AY 2029–30 nears the 18-month calendar (around spring 2027 for fall 2028 coverage; 2029 meetings around mid-2027).
 - **February check:** STA (Jan 14–17) and CSA Winter (Jan 18–22) will be over; move them to past.
-- **Rotation:** 23 entries still carry the Sep 22 `lastVerified`; work through the "Least recently verified" list each month.
+- **Rotation:** SCCM 2027 and CSA Summer 2027 still carry the Sep 22 `lastVerified`; work through the "Least recently verified" list each month.
 
 
 
